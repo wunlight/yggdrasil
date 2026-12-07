@@ -16,12 +16,14 @@ import { PROJECTS } from "~/constants/projects";
         v-for="item in PROJECTS.filter((p) => p.featured)"
         :key="item.title"
         :data="item"
+        severity="success"
       />
     </div>
     <UiButton
       label="View Projects"
       icon="icon-[tabler--arrow-up-right]"
       icon-pos="right"
+      severity="secondary"
       class="self-center text-black"
       @click="navigateTo('projects')"
     />

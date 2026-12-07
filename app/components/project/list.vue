@@ -10,7 +10,7 @@ import { PROJECTS } from "~/constants/projects";
     style="border-top-style: dashed"
   >
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
-      <ProjectCard v-for="item in PROJECTS" :key="item.title" :data="item" />
+      <ProjectCard v-for="item in PROJECTS" :key="item.title" :data="item" severity="success" />
     </div>
   </div>
 </template>
