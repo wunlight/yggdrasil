@@ -1,4 +1,105 @@
 <script setup lang="ts">
+withDefaults(
+  defineProps<{
+    data: Project;
+    severity?: "primary" | "secondary" | "success" | "warn" | "danger" | "plain";
+  }>(),
+  {
+    severity: "primary",
+  },
+);
+</script>
+
+<template>
+  <div class="relative flex flex-col">
+    <div class="thumbnail" :class="severity">
+      <img
+        v-if="data.thumbnail"
+        :src="data.thumbnail"
+        :alt="data.title"
+        class="aspect-video object-cover"
+      />
+      <span v-else class="icon-[tabler--photo-off] size-10"></span>
+    </div>
+    <div class="absolute right-3 top-3 flex gap-3">
+      <button
+        v-if="data.links.blog"
+        class="btn success sm px-0! aspect-square"
+        @click="navigateTo(data.links.blog)"
+      >
+        <span class="icon-[tabler--book]"></span>
+      </button>
+      <a
+        v-if="data.links.github"
+        :href="data.links.github"
+        target="_blank"
+        class="btn plain sm px-0! aspect-square"
+      >
+        <span class="icon-[tabler--brand-github]"></span>
+      </a>
+      <a
+        v-if="data.links.live"
+        :href="data.links.live"
+        target="_blank"
+        class="btn warn sm px-0! aspect-square"
+      >
+        <span class="icon-[tabler--arrow-up-right]"></span>
+      </a>
+    </div>
+    <div class="flex flex-col gap-3 p-3">
+      <h2 class="line-clamp-2 font-medium text-base md:text-lg xl:text-xl">{{ data.title }}</h2>
+      <div class="flex flex-wrap gap-3">
+        <div v-for="item in data.techStacks" class="badge primary sm">
+          <span>{{ item }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.thumbnail {
+  --highlight-shadow-color: var(--color-cyan-400);
+
+  display: grid;
+  place-content: center;
+  aspect-ratio: 16/9;
+  color: var(--color-zinc-300);
+  background-color: var(--color-zinc-700);
+  border: 4px solid var(--color-black);
+  border-radius: var(--radius-lg);
+  box-shadow:
+    4px 4px 0 0 var(--highlight-shadow-color),
+    8px 8px 0 0 var(--color-black);
+  overflow: hidden;
+}
+
+.thumbnail.primary {
+  --highlight-shadow-color: var(--color-cyan-400);
+}
+
+.thumbnail.secondary {
+  --highlight-shadow-color: var(--color-purple-400);
+}
+
+.thumbnail.success {
+  --highlight-shadow-color: var(--color-lime-400);
+}
+
+.thumbnail.warn {
+  --highlight-shadow-color: var(--color-amber-400);
+}
+
+.thumbnail.danger {
+  --highlight-shadow-color: var(--color-red-400);
+}
+
+.thumbnail.plain {
+  --highlight-shadow-color: var(--color-white);
+}
+</style>
+
+<!-- <script setup lang="ts">
 const SEVERITY = ["primary", "secondary", "success", "warn", "danger", "plain"] as const;
 type Severity = (typeof SEVERITY)[number];
 
@@ -86,4 +187,4 @@ const shadowClass = computed(() => `nb-shadow-${props.severity}`);
     4px 4px 0 0 #ffffff,
     8px 8px 0 0 var(--color-black);
 }
-</style>
+</style> -->

@@ -83,7 +83,7 @@ const scrollToTop = () => {
   <ContactDialog v-model="showContact" />
 
   <div
-    class="fixed right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] bottom-6 z-30 opacity-0 invisible translate-y-4 transition-all duration-200"
+    class="fixed right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] bottom-6 z-30 opacity-0 invisible tranzinc-y-4 transition-all duration-200"
     id="scroll-to-top"
   >
     <UiButton icon="icon-[tabler--arrow-up]" severity="plain" squared @click="scrollToTop" />

@@ -1,0 +1,177 @@
+@import "./tailwind.css";
+
+@plugin "@iconify/tailwind4";
+
+html {
+  container-type: scroll-state;
+}
+
+.content-wrapper {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+}
+
+/* BADGE */
+.badge {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-white);
+  --badge-px: 0.375rem;
+  --badge-h: 1.75rem;
+  --badge-fs: var(--text-sm);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-lg);
+  box-shadow: 4px 4px 0 0 var(--color-black);
+
+  font-weight: var(--font-weight-medium);
+  color: var(--badge-color);
+  background-color: var(--badge-bg);
+  padding-inline: var(--badge-px);
+  height: var(--badge-h);
+  font-size: var(--badge-fs);
+}
+
+.badge.plain {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-white);
+}
+
+.badge.primary {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-cyan-400);
+}
+
+.badge.secondary {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-purple-400);
+}
+
+.badge.success {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-lime-400);
+}
+
+.badge.warn {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-amber-400);
+}
+
+.badge.danger {
+  --badge-color: var(--color-black);
+  --badge-bg: var(--color-rose-400);
+}
+
+.badge.sm {
+  --badge-px: 0.375rem;
+  --badge-h: 1.25rem;
+  --badge-fs: var(--text-xs);
+}
+
+.badge.md {
+  --badge-px: 0.375rem;
+  --badge-h: 1.75rem;
+  --badge-fs: var(--text-sm);
+}
+
+.badge.lg {
+  --badge-px: 0.75rem;
+  --badge-h: 2.25rem;
+  --badge-fs: var(--text-base);
+}
+
+/* BUTTON */
+.btn {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-cyan-400);
+  --btn-bg-hover: var(--color-cyan-500);
+
+  --btn-px: 0.75rem;
+  --btn-h: 2.5rem;
+  --btn-fs: var(--text-base);
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  font-weight: 500;
+  border: 2px solid var(--color-black);
+  border-radius: var(--radius-lg);
+  box-shadow: 4px 4px 0 0 var(--color-black);
+  cursor: pointer;
+  transition: all 200ms ease;
+
+  color: var(--btn-color);
+  background-color: var(--btn-bg);
+  padding-inline: var(--btn-px);
+  height: var(--btn-h);
+  font-size: var(--btn-fs);
+}
+
+.btn:hover:not(:disabled) {
+  background-color: var(--btn-bg-hover);
+}
+
+.btn:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+.btn:disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.btn.primary {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-cyan-400);
+  --btn-bg-hover: var(--color-cyan-500);
+}
+
+.btn.secondary {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-purple-400);
+  --btn-bg-hover: var(--color-purple-500);
+}
+
+.btn.success {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-lime-400);
+  --btn-bg-hover: var(--color-lime-500);
+}
+
+.btn.warn {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-amber-400);
+  --btn-bg-hover: var(--color-amber-500);
+}
+
+.btn.danger {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-red-400);
+  --btn-bg-hover: var(--color-red-500);
+}
+
+.btn.plain {
+  --btn-color: var(--color-black);
+  --btn-bg: var(--color-white);
+  --btn-bg-hover: var(--color-zinc-200);
+}
+
+.btn.sm {
+  --btn-h: 2rem;
+  --btn-fs: var(--text-sm);
+}
+
+.btn.md {
+  --btn-h: 2.5rem;
+  --btn-fs: var(--text-base);
+}
+
+.btn.lg {
+  --btn-h: 3rem;
+  --btn-fs: var(--text-lg);
+}

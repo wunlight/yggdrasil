@@ -1,7 +1,5 @@
 @import "tailwindcss";
 
-@plugin "@iconify/tailwind4";
-
 @font-face {
   font-family: "Space Grotesk";
   src: url("/fonts/space-grotesk/SpaceGrotesk[wght].woff2") format("woff2");
@@ -12,8 +10,4 @@
 
 @theme {
   --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-}
-
-html {
-  container-type: scroll-state;
 }
