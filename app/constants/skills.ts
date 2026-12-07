@@ -10,7 +10,7 @@ import vue from "~/assets/images/skills/vue.svg";
 
 export const SKILLS = [
   { name: "TypeScript", src: typescript },
-  { name: "Vue 3", src: vue },
+  { name: "Vue", src: vue },
   { name: "Nuxt", src: nuxt },
   { name: "Tailwind CSS", src: tailwindcss },
   { name: "Three.js", src: threejs },

@@ -1,11 +1,12 @@
 <script setup lang="ts">
 import { PROJECTS } from "~/constants/projects";
+import { SKILLS } from "~/constants/skills";
 </script>
 
 <template>
   <!-- HERO -->
   <div
-    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-amber-100 border-x-4 border-black"
+    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-amber-50 border-x-4 border-black"
   >
     <div class="flex flex-col">
       <h6 class="flex flex-col uppercase font-medium text-5xl md:text-6xl xl:text-7xl">
@@ -31,10 +32,10 @@ import { PROJECTS } from "~/constants/projects";
 
   <!-- SERVICES -->
   <div
-    class="content-wrapper grid grid-cols-1 md:grid-cols-2 md:grid-rows-6 bg-amber-200 border-x-4 border-t-4 border-black"
+    class="content-wrapper grid grid-cols-1 md:grid-cols-2 md:grid-rows-6 bg-amber-50 border-x-4 border-t-4 border-black"
     style="border-top-style: dashed"
   >
-    <div class="order-1 md:order-2 services-cell bg-amber-400 border-b-4">
+    <div class="order-1 md:order-2 services-cell bg-amber-300 border-b-4">
       <h6 class="self-end uppercase font-medium text-lg md:text-xl xl:text-2xl">02 | Services</h6>
     </div>
     <div
@@ -87,7 +88,23 @@ import { PROJECTS } from "~/constants/projects";
     </button>
   </div>
 
-  <HomeSkills />
+  <!-- SKILLS -->
+  <div
+    class="content-wrapper grid grid-cols-1 xl:grid-cols-5 gap-12 px-4 md:px-8 lg:px-12 py-12 bg-rose-50 border-x-4 border-black"
+  >
+    <div class="xl:col-span-2 flex flex-col gap-3">
+      <h6 class="uppercase font-medium text-lg md:text-xl xl:text-2xl">04 | Skills</h6>
+    </div>
+    <div class="xl:col-span-3 flex flex-wrap justify-center gap-4.5">
+      <SkillsCard
+        v-for="(item, idx) in SKILLS"
+        :key="`${item.name}-${idx}`"
+        :name="item.name"
+        :imgSrc="item.src"
+        class="size-30"
+      />
+    </div>
+  </div>
 </template>
 
 <style scoped>
