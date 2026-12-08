@@ -25,7 +25,7 @@ withDefaults(
       <button
         v-if="data.links.blog"
         class="btn success sm px-0! aspect-square"
-        @click="navigateTo(data.links.blog)"
+        @click="navigateTo(`/projects/${data.id}`)"
       >
         <span class="icon-[tabler--book]"></span>
       </button>
@@ -49,8 +49,13 @@ withDefaults(
     <div class="flex flex-col gap-3 p-3">
       <h2 class="line-clamp-2 font-medium text-base md:text-lg xl:text-xl">{{ data.title }}</h2>
       <div class="flex flex-wrap gap-3">
-        <div v-for="item in data.techStacks" class="badge primary sm">
-          <span>{{ item }}</span>
+        <div
+          v-for="(item, idx) in data.techStacks"
+          :key="`${item.name}-${idx}`"
+          class="badge"
+          :class="item.severity"
+        >
+          <span>{{ item.name }}</span>
         </div>
       </div>
     </div>

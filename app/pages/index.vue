@@ -6,7 +6,7 @@ import { SKILLS } from "~/constants/skills";
 <template>
   <!-- HERO -->
   <div
-    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-amber-50 border-x-4 border-black"
+    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-amber-100 border-x-4 border-black"
   >
     <div class="flex flex-col">
       <h6 class="flex flex-col uppercase font-medium text-5xl md:text-6xl xl:text-7xl">
@@ -65,10 +65,14 @@ import { SKILLS } from "~/constants/skills";
         and internal tools to scalable SaaS platforms. Engineered for clean architecture, high
         performance, and seamless API integration.
       </p>
-      <button class="btn success self-start mt-3">
-        <span class="icon-[tabler--phone]"></span>
-        <span>Let's Talk</span>
-      </button>
+      <ContactDialog>
+        <template #trigger="{ open }">
+          <button class="btn success self-start mt-3" @click="open">
+            <span class="icon-[tabler--phone]"></span>
+            <span>Let's Talk</span>
+          </button>
+        </template>
+      </ContactDialog>
     </div>
   </div>
 

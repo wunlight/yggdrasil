@@ -2,56 +2,60 @@ import amigo from "~/assets/images/projects/amigo.png";
 import apilogik from "~/assets/images/projects/apilogik.png";
 import datis from "~/assets/images/projects/datis.png";
 import eragon from "~/assets/images/projects/eragon.png";
-// import heimdall from "~/assets/images/projects/heimdall.png";
 
 export const PROJECTS: Project[] = [
   {
-    id: "005-amigo",
-    title: "POS - Amigo Motor",
+    id: "amigo",
+    title: "POS System - Amigo Motor",
     thumbnail: amigo,
-    techStacks: ["Go", "TypeScript", "Nuxt"],
+    techStacks: [
+      { name: "Go", severity: "primary" },
+      { name: "TypeScript", severity: "plain" },
+      { name: "Nuxt", severity: "success" },
+      { name: "PostgreSQL", severity: "warn" },
+    ],
     links: {
-      github: "https://github.com/wunlight/amigo-client",
-      blog: "/projects/amigo",
+      github: "https://github.com/wunlight/amigo-workshop",
+      blog: true,
     },
     featured: true,
+    component: defineAsyncComponent(() => import("~/components/project/amigo.vue")),
   },
-  // {
-  //   id: "006-heimdall",
-  //   title: "Heimdall - Spatial Monitoring Prototype",
-  //   thumbnail: heimdall,
-  //   techStacks: ["Vue 3", "Three.js", "Leaflet"],
-  //   links: {
-  //     live: "https://heimdall-prototype.vercel.app/",
-  //     github: "https://github.com/wunlight/heimdall-prototype",
-  //   },
-  //   featured: true,
-  // },
   {
-    id: "003-apilogik",
+    id: "apilogik",
     title: "Realtime Fire Panel Monitoring - Apilogik Watch",
     thumbnail: apilogik,
-    techStacks: ["TypeScript", "Vue", "Leaflet"],
+    techStacks: [
+      { name: "TypeScript", severity: "plain" },
+      { name: "Vue", severity: "success" },
+      { name: "Leaflet", severity: "secondary" },
+    ],
     links: {
       live: "https://apilogik.com/",
     },
     featured: true,
   },
   {
-    id: "001-datis",
+    id: "datis",
     title: "DATIS - Company Profile",
     thumbnail: datis,
-    techStacks: ["Nuxt", "Express.js"],
+    techStacks: [
+      { name: "Nuxt", severity: "success" },
+      { name: "Express.js", severity: "plain" },
+    ],
     links: {
       live: "https://datis.co.id/",
     },
     featured: true,
   },
   {
-    id: "002-eragon",
+    id: "eragon",
     title: "Eragon - Company Profile",
     thumbnail: eragon,
-    techStacks: ["Nuxt", "Express.js"],
+    techStacks: [
+      { name: "Nuxt", severity: "success" },
+      { name: "Express.js", severity: "plain" },
+    ],
     links: {
       live: "https://www.eragon.co.id/",
     },

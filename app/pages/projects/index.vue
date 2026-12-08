@@ -5,7 +5,7 @@ import { PROJECTS } from "~/constants/projects";
 <template>
   <!-- HERO -->
   <div
-    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-rose-50 border-x-4 border-black"
+    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-rose-100 border-x-4 border-black"
   >
     <h6 class="flex flex-col uppercase font-medium text-5xl md:text-6xl xl:text-7xl">
       <span>What</span>
