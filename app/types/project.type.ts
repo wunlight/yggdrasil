@@ -8,6 +8,7 @@ interface TechStack {
 export interface Project {
   id: string;
   title: string;
+  blogTitle?: string[];
   thumbnail: string;
   techStacks: TechStack[];
   links: {

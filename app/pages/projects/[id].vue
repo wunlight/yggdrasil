@@ -12,8 +12,8 @@ const projectData = computed(() => PROJECTS.find((item) => item.id === id.value)
   <div
     class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-lime-100 border-x-4 border-black"
   >
-    <h6 class="flex flex-col max-w-lg uppercase font-medium text-5xl md:text-6xl xl:text-7xl">
-      <span>{{ projectData?.title ?? "Project Name" }}</span>
+    <h6 class="flex flex-col max-w-lg uppercase font-medium text-5xl md:text-6xl">
+      <span v-for="item in projectData?.blogTitle">{{ item }}</span>
     </h6>
     <div v-if="projectData" class="self-end flex flex-wrap justify-end gap-3 max-w-64">
       <div
