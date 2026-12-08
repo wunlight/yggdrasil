@@ -7,7 +7,7 @@ import eragon from "~/assets/images/projects/eragon.png";
 export const PROJECTS: Project[] = [
   {
     id: "005-amigo",
-    title: "Amigo Workshop - POS",
+    title: "POS - Amigo Motor",
     thumbnail: amigo,
     techStacks: ["Go", "TypeScript", "Nuxt"],
     links: {
@@ -29,9 +29,9 @@ export const PROJECTS: Project[] = [
   // },
   {
     id: "003-apilogik",
-    title: "Apilogik Watch - Realtime Fire Panel Monitoring ",
+    title: "Realtime Fire Panel Monitoring - Apilogik Watch",
     thumbnail: apilogik,
-    techStacks: ["Vue 3", "Leaflet", "TypeScript"],
+    techStacks: ["TypeScript", "Vue", "Leaflet"],
     links: {
       live: "https://apilogik.com/",
     },
