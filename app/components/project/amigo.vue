@@ -1,9 +1,15 @@
+<script setup lang="ts">
+import cashier from "~/assets/images/projects/amigo/cashier.png";
+import dashboard from "~/assets/images/projects/amigo/dashboard.png";
+import receipt from "~/assets/images/projects/amigo/receipt.png";
+</script>
+
 <template>
   <div class="flex flex-col gap-3">
     <h3 class="section-title">Reducing Calculation Overhead in a Motorcycle Repair Shop</h3>
     <p>
       This project started with a simple goal at home: making day-to-day operations a bit lighter
-      for my dad at hit motorcycle repair shop. Even though he has been <b>fixing bikes</b> and
+      for my dad at motorcycle repair shop. Even though he has been <b>fixing bikes</b> and
       <b>calculating service charges</b> since he was young, adding up service items by hand during
       busy hours becomes tiring and prone to miscalculation as age catches up.
     </p>
@@ -19,6 +25,11 @@
         for without relying on physical paper slips that are easy to misplace.
       </li>
     </ol>
+    <img
+      :src="receipt"
+      alt="digital receipt"
+      class="self-center w-64 border-4 border-black shadow-[4px_4px_0_0_var(--color-lime-400),8px_8px_0_0_var(--color-black)] rounded-lg"
+    />
     <p>
       Because of that, I built a <b>Point of Sale (POS) system</b> focused specifically on recording
       services. It is designed to cut out repetitive mental math so serving customers and logging
@@ -56,6 +67,11 @@
         it can be created directly from the cashier page and immediately added to the active cart
         once saved.
       </li>
+      <img
+        :src="cashier"
+        alt="cashier page"
+        class="mx-auto mt-3 mb-6 max-w-lg border-4 border-black shadow-[4px_4px_0_0_var(--color-sky-500),8px_8px_0_0_var(--color-black)] rounded-lg"
+      />
       <li>
         <b>Duplicate Prevention with Idempotency Keys</b>: During rush hours or unstable
         connections, accidental double-clicks or retries shouldn't create duplicate transactions.
@@ -67,6 +83,11 @@
         without manual end-of-day tallying, the system includes a daily report dashboard alongside a
         reporting view with custom date filters and quick weekly or monthly duration presets.
       </li>
+      <img
+        :src="dashboard"
+        alt="dashboard page"
+        class="mx-auto mt-3 mb-6 max-w-lg border-4 border-black shadow-[4px_4px_0_0_var(--color-rose-500),8px_8px_0_0_var(--color-black)] rounded-lg"
+      />
     </ol>
 
     <h3 class="section-title">Pragmatic Stack & Checkout Flow</h3>
