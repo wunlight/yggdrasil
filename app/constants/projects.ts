@@ -1,4 +1,4 @@
-import amigo from "~/assets/images/projects/amigo.png";
+import amigo from "~/assets/images/projects/amigo/cashier.png";
 import apilogik from "~/assets/images/projects/apilogik.png";
 import datis from "~/assets/images/projects/datis.png";
 import eragon from "~/assets/images/projects/eragon.png";
