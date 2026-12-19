@@ -42,7 +42,10 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
       services and spareparts, reviewing transaction details, adjusting prices when necessary, and
       completing payments.
     </p>
-    <img :src="cashier" class="self-center max-w-3xl border-4 border-black rounded-lg" />
+    <img
+      :src="cashier"
+      class="self-center max-w-3xl border-4 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-lime-400),8px_8px_0_0_var(--color-zinc-950)]"
+    />
 
     <h3 class="section-title">Designing the Cashier Interface</h3>
     <p>
@@ -179,7 +182,10 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
       transaction activity. Each section provides a different perspective on workshop operations,
       helping users understand not only how much revenue is generated but also where it comes from.
     </p>
-    <img :src="dashboard" class="self-center max-w-3xl border-4 border-black rounded-lg" />
+    <img
+      :src="dashboard"
+      class="self-center max-w-3xl border-4 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-rose-400),8px_8px_0_0_var(--color-zinc-950)]"
+    />
 
     <h3 class="section-title">Monitoring Daily Performance</h3>
     <p>
