@@ -46,11 +46,6 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
       :src="cashier"
       class="self-center max-w-3xl border-4 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-lime-400),8px_8px_0_0_var(--color-zinc-950)]"
     />
-
-    <h3 class="section-title">Designing the Cashier Interface</h3>
-    <p>
-      The interface is organized into three main areas that work together within a single workspace.
-    </p>
     <p>
       The <b>Catalog Area</b> occupies most of the left side of the screen and is divided into
       Operations and Spareparts. Operations are displayed in a horizontal scrollable rail at the
@@ -72,12 +67,9 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
     <h3 class="section-title">Selecting and Managing Catalog Items</h3>
     <p>
       The catalog is divided into two categories: Operations and Spareparts. Both use a simple
-      structure consisting of a name and a default price.
-    </p>
-    <p>
-      Operations represent workshop services, such as oil changes or carburetor servicing, while
-      Spareparts represent physical products sold by the workshop, such as engine oil, spark plugs,
-      and brake pads.
+      structure consisting of a name and a default price. Operations represent workshop services,
+      such as oil changes or carburetor servicing, while Spareparts represent physical products sold
+      by the workshop, such as engine oil, spark plugs, and brake pads.
     </p>
     <p>
       Cashiers can search for items using the filter available in each catalog section. If an item
@@ -88,12 +80,10 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
     <p>
       Each catalog card displays the item name and default price, with a compact layout to maximize
       the number of visible items. Selecting an item through the + button immediately adds it to the
-      Transaction Cart with an initial quantity of one.
-    </p>
-    <p>
-      The interaction differs slightly between the two categories. Spareparts display - / + controls
-      after being added, allowing cashiers to adjust quantities directly from the catalog.
-      Operations, on the other hand, display a removal icon instead of quantity controls.
+      Transaction Cart with an initial quantity of one. The interaction differs slightly between the
+      two categories. Spareparts display - / + controls after being added, allowing cashiers to
+      adjust quantities directly from the catalog. Operations, on the other hand, display a removal
+      icon instead of quantity controls.
     </p>
     <p>
       This distinction is intentional. Although workshop services can occasionally be charged more
@@ -106,12 +96,9 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
     <h3 class="section-title">Managing Transaction Details</h3>
     <p>
       The Transaction Cart acts as the central place for reviewing and adjusting selected items
-      before checkout.
-    </p>
-    <p>
-      Each cart item displays its name, quantity, active price, and line subtotal. Cashiers can
-      increase or decrease quantities using the - / + controls or remove items entirely using the
-      trash icon.
+      before checkout. Each cart item displays its name, quantity, active price, and line subtotal.
+      Cashiers can increase or decrease quantities using the - / + controls or remove items entirely
+      using the trash icon.
     </p>
     <p>
       One important consideration in conventional workshop transactions is pricing flexibility. The
@@ -135,13 +122,10 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
     <h3 class="section-title">Completing the Checkout Process</h3>
     <p>
       Once the cashier has reviewed the cart, selecting the Checkout button initiates the payment
-      confirmation process.
-    </p>
-    <p>
-      The frontend prepares the transaction data, including the selected Operations and Spareparts,
-      their quantities, active selling prices, category subtotals, and Grand Total. A checkout
-      dialog then allows the cashier to select the payment method, either Cash or Transfer, and
-      optionally provide a transaction note.
+      confirmation process. The frontend prepares the transaction data, including the selected
+      Operations and Spareparts, their quantities, active selling prices, category subtotals, and
+      Grand Total. A checkout dialog then allows the cashier to select the payment method, either
+      Cash or Transfer, and optionally provide a transaction note.
     </p>
     <p>
       The system focuses on recording which payment method was used rather than handling the actual
@@ -157,11 +141,8 @@ import dashboard from "~/assets/images/projects/amigo/dashboard.png";
     <p>
       The backend stores and uses this key to identify previously processed checkout requests. If
       the same transaction request is retried, the idempotency mechanism prevents the same sale from
-      being recorded more than once.
-    </p>
-    <p>
-      This approach helps maintain transaction consistency even when network interruptions or
-      unexpected request failures occur.
+      being recorded more than once. This approach helps maintain transaction consistency even when
+      network interruptions or unexpected request failures occur.
     </p>
     <p>
       Ultimately, the Cashier workflow is designed to keep everyday sales operations simple. By
