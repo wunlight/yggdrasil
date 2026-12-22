@@ -2,11 +2,12 @@ import amigo from "~/assets/images/projects/amigo/cashier.png";
 import apilogik from "~/assets/images/projects/apilogik.png";
 import datis from "~/assets/images/projects/datis.png";
 import eragon from "~/assets/images/projects/eragon.png";
+import heimdall from "~/assets/images/projects/heimdall.png";
 
 export const PROJECTS: Project[] = [
   {
     id: "amigo",
-    title: "POS System - Amigo Motor",
+    title: "Amigo Motor - POS System",
     blogTitle: ["POS System", "Amigo Motor"],
     thumbnail: amigo,
     techStacks: [
@@ -23,8 +24,23 @@ export const PROJECTS: Project[] = [
     component: defineAsyncComponent(() => import("~/components/project/amigo.vue")),
   },
   {
+    id: "heimdall",
+    title: "Heimdall Prototype - 3D Spatial View",
+    thumbnail: heimdall,
+    techStacks: [
+      { name: "TypeScript", severity: "primary" },
+      { name: "Three.js", severity: "plain" },
+      { name: "PostgreSQL", severity: "warn" },
+    ],
+    links: {
+      github: "https://github.com/wunlight/heimdall-prototype",
+      live: "https://heimdall-prototype.vercel.app",
+    },
+    featured: true,
+  },
+  {
     id: "apilogik",
-    title: "Realtime Fire Panel Monitoring - Apilogik Watch",
+    title: "Apilogik Watch - Realtime Fire Alarm Monitoring",
     blogTitle: ["Realtime Monitoring", "Apilogik Watch"],
     thumbnail: apilogik,
     techStacks: [
@@ -50,7 +66,6 @@ export const PROJECTS: Project[] = [
     links: {
       live: "https://datis.co.id/",
     },
-    featured: true,
   },
   {
     id: "eragon",
