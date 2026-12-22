@@ -82,8 +82,8 @@
     --btn-font-size: var(--text-base);
     --btn-color: var(--color-black);
     --btn-color-hover: var(--color-black);
-    --btn-bg-color: var(--color-cyan-400);
-    --btn-bg-color-hover: var(--color-cyan-500);
+    --btn-bg-color: var(--color-white);
+    --btn-bg-color-hover: var(--color-slate-100);
 
     @apply flex items-center justify-center font-medium border-2 border-black rounded-lg cursor-pointer transition-all not-disabled:active:scale-95;
     gap: var(--btn-base-gap);
@@ -100,8 +100,8 @@
     }
 
     &:hover:not(:disabled) {
-      color: var(--button-color-hover);
-      background-color: var(--button-bg-color-hover);
+      color: var(--btn-color-hover);
+      background-color: var(--btn-bg-color-hover);
     }
 
     &.primary {

@@ -24,13 +24,20 @@ const scrollToTop = () => {
   <slot />
 
   <div class="fixed top-6 right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] z-50">
-    <UiButton
-      :icon="showMenu ? 'icon-[tabler--x]' : 'icon-[tabler--menu-2]'"
-      severity="plain"
-      squared
-      :raised="!showMenu"
-      @click="showMenu = !showMenu"
-    />
+    <button class="btn lg:hidden px-0" @click="showMenu = !showMenu">
+      <span v-if="showMenu" class="icon-[tabler--x]"></span>
+      <span v-else class="icon-[tabler--menu-2]"></span>
+    </button>
+    <div
+      class="hidden lg:flex gap-3 p-3 bg-white border-2 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-black)]"
+    >
+      <button class="btn border-none shadow-none" @click="navTo('/')">Home</button>
+      <button class="btn border-none shadow-none" @click="navTo('/projects')">Projects</button>
+      <button class="btn border-none shadow-none" @click="openContact">Contact</button>
+      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" @click="showMenu = false">
+        <button class="btn success shadow-none">My Resume</button>
+      </a>
+    </div>
   </div>
 
   <div
@@ -65,7 +72,6 @@ const scrollToTop = () => {
           :raised="false"
           @click="navTo('/projects')"
         />
-        <!-- <UiButton label="Blog" severity="plain" :outlined="false" :raised="false" /> -->
         <UiButton
           label="Contact"
           severity="plain"
