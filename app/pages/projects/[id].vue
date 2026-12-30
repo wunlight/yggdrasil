@@ -8,7 +8,6 @@ const projectData = computed(() => PROJECTS.find((item) => item.id === id.value)
 </script>
 
 <template>
-  <!-- HERO -->
   <div
     class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-lime-100 border-x-4 border-black"
   >
@@ -27,7 +26,6 @@ const projectData = computed(() => PROJECTS.find((item) => item.id === id.value)
     </div>
   </div>
 
-  <!-- CONTENTS -->
   <div
     class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 xl:px-24 py-12 bg-white border-x-4 border-t-4 border-black"
     style="border-top-style: dashed"

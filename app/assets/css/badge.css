@@ -20,5 +20,20 @@
       --badge-color: var(--color-black);
       --badge-bg-color: var(--color-cyan-400);
     }
+
+    &.lime {
+      --badge-color: var(--color-black);
+      --badge-bg-color: var(--color-lime-400);
+    }
+
+    &.purple {
+      --badge-color: var(--color-black);
+      --badge-bg-color: var(--color-purple-400);
+    }
+
+    &.amber {
+      --badge-color: var(--color-black);
+      --badge-bg-color: var(--color-amber-400);
+    }
   }
 }
