@@ -1,7 +1,6 @@
 @layer components {
   .btn {
     --btn-accent-color: var(--color-zinc-800);
-    --btn-soft-color: var(--color-zinc-50);
     --btn-color: var(--btn-accent-color);
     --btn-background: var(--color-white);
     --btn-hover-background: var(--color-zinc-100);
@@ -24,11 +23,17 @@
     box-shadow: 4px 4px 0 0 var(--color-black);
 
     &.lime {
-      --btn-accent-color: var(--color-lime-400);
-      --btn-soft-color: var(--color-lime-100);
+      --btn-accent-color: var(--color-lime-300);
       --btn-color: var(--color-black);
       --btn-background: var(--btn-accent-color);
-      --btn-hover-background: var(--color-lime-300);
+      --btn-hover-background: var(--color-lime-400);
+    }
+
+    &.purple {
+      --btn-accent-color: var(--color-purple-300);
+      --btn-color: var(--color-black);
+      --btn-background: var(--btn-accent-color);
+      --btn-hover-background: var(--color-purple-400);
     }
 
     &.small {

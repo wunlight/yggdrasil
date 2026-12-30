@@ -1,5 +1,6 @@
 @import "tailwindcss";
 
+@import "badge.css";
 @import "button.css";
 
 @plugin "@iconify/tailwind4";
@@ -14,69 +15,6 @@
 
 @theme {
   --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
-}
-
-@layer components {
-  .badge {
-    --badge-color: var(--color-black);
-    --badge-bg-color: var(--color-white);
-    --badge-base-gap: 0.375rem;
-    --badge-base-size: 1.75rem;
-    --badge-font-size: var(--text-sm);
-
-    @apply flex items-center justify-center font-medium border-2 border-black rounded-lg;
-    min-width: var(--badge-base-size);
-    height: var(--badge-base-size);
-    gap: var(--badge-base-gap);
-    padding-inline: var(--badge-base-gap);
-    font-size: var(--badge-font-size);
-    color: var(--badge-color);
-    background-color: var(--badge-bg-color);
-    box-shadow: 4px 4px 0 0 var(--color-black);
-
-    &.primary {
-      --badge-color: var(--color-black);
-      --badge-bg-color: var(--color-cyan-400);
-    }
-
-    &.secondary {
-      --badge-color: var(--color-black);
-      --badge-bg-color: var(--color-purple-400);
-    }
-
-    &.success {
-      --badge-color: var(--color-black);
-      --badge-bg-color: var(--color-lime-400);
-    }
-
-    &.warn {
-      --badge-color: var(--color-black);
-      --badge-bg-color: var(--color-amber-400);
-    }
-
-    &.danger {
-      --badge-color: var(--color-black);
-      --badge-bg-color: var(--color-rose-400);
-    }
-
-    &.sm {
-      --badge-base-gap: 0.375rem;
-      --badge-base-size: 1.25rem;
-      --badge-font-size: var(--text-xs);
-    }
-
-    &.md {
-      --badge-base-gap: 0.375rem;
-      --badge-base-size: 1.75rem;
-      --badge-font-size: var(--text-sm);
-    }
-
-    &.lg {
-      --badge-base-gap: 0.75rem;
-      --badge-base-size: 2.25rem;
-      --badge-font-size: var(--text-base);
-    }
-  }
 }
 
 html {
