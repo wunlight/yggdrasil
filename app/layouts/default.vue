@@ -21,78 +21,68 @@ const scrollToTop = () => {
 </script>
 
 <template>
-  <slot />
+  <div class="relative flex flex-col h-screen">
+    <slot />
 
-  <div class="fixed top-6 right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] z-50">
-    <button class="btn lg:hidden px-0" @click="showMenu = !showMenu">
-      <span v-if="showMenu" class="icon-[tabler--x]"></span>
-      <span v-else class="icon-[tabler--menu-2]"></span>
-    </button>
-    <div
-      class="hidden lg:flex gap-3 p-3 bg-white border-2 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-black)]"
-    >
-      <button class="btn border-none shadow-none" @click="navTo('/')">Home</button>
-      <button class="btn border-none shadow-none" @click="navTo('/projects')">Projects</button>
-      <button class="btn border-none shadow-none" @click="openContact">Contact</button>
-      <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" @click="showMenu = false">
-        <button class="btn success shadow-none">My Resume</button>
-      </a>
-    </div>
-  </div>
-
-  <div
-    v-if="showMenu"
-    class="fixed isolate inset-0 z-40 bg-zinc-900/50 backdrop-blur"
-    @click.self="showMenu = false"
-  />
-
-  <Transition
-    enter-active-class="origin-top-right transition duration-200 ease-out"
-    enter-from-class="opacity-0 scale-5"
-    enter-to-class="opacity-100 scale-100"
-    leave-active-class="origin-top-right transition duration-150 ease-in"
-    leave-from-class="opacity-100 scale-100"
-    leave-to-class="opacity-0 scale-75"
-  >
-    <div v-if="showMenu" class="fixed isolate inset-0 z-40">
-      <div
-        class="fixed top-0 right-0 z-40 flex flex-col items-start gap-4 p-6 w-64 md:w-80 xl:w-100 bg-white shadow-[0_0_0_6px_#000000] rounded-bl-lg"
+    <div class="fixed right-6 top-6 z-2">
+      <button
+        class="btn xl:hidden size-10"
+        :class="showMenu ? 'shadow-none' : ''"
+        @click="showMenu = !showMenu"
       >
-        <UiButton
-          label="Home"
-          severity="plain"
-          :outlined="false"
-          :raised="false"
-          @click="navTo('/')"
-        />
-        <UiButton
-          label="Projects"
-          severity="plain"
-          :outlined="false"
-          :raised="false"
-          @click="navTo('/projects')"
-        />
-        <UiButton
-          label="Contact"
-          severity="plain"
-          :outlined="false"
-          :raised="false"
-          @click="openContact"
-        />
-        <a href="/resume.pdf" target="_blank" rel="noopener noreferrer" @click="showMenu = false">
-          <UiButton label="My Resume" severity="success" />
+        <span class="icon-[tabler--menu-2] text-lg"></span>
+      </button>
+
+      <div class="btn hidden xl:flex py-3 hover:bg-white">
+        <button class="btn border-none shadow-none" @click="navTo('/')">Home</button>
+        <button class="btn border-none shadow-none" @click="navTo('/projects')">Projects</button>
+        <button class="btn border-none shadow-none" @click="openContact">Contact</button>
+        <a
+          href="/resume.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn lime shadow-none"
+          @click="showMenu = false"
+        >
+          <span>My Resume</span>
         </a>
       </div>
     </div>
-  </Transition>
 
-  <ContactDialog v-model="showContact" />
+    <Transition name="menu-overlay">
+      <div v-if="showMenu" class="fixed inset-0 z-1 xl:hidden bg-slate-950/15">
+        <Transition name="menu-container" appear>
+          <div class="fixed right-3 top-4 btn menu-origin">
+            <div class="flex flex-col gap-1.5 w-52">
+              <button class="btn shadow-none" @click="navTo('/')">Home</button>
+              <button class="btn shadow-none" @click="navTo('/projects')">Projects</button>
+              <button class="btn shadow-none" @click="openContact">Contact</button>
+              <a
+                href="/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn lime shadow-none"
+                @click="showMenu = false"
+              >
+                <span>My Resume</span>
+              </a>
+            </div>
+            <div class="size-10"></div>
+          </div>
+        </Transition>
+      </div>
+    </Transition>
 
-  <div
-    class="fixed right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] bottom-6 z-30 opacity-0 invisible tranzinc-y-4 transition-all duration-200"
-    id="scroll-to-top"
-  >
-    <UiButton icon="icon-[tabler--arrow-up]" severity="plain" squared @click="scrollToTop" />
+    <ContactDialog v-model="showContact" />
+
+    <div
+      class="fixed right-6 xl:right-[max(0px,calc((100vw-1200px)/2))] bottom-6 z-30 opacity-0 invisible tranzinc-y-4 transition-all duration-200"
+      id="scroll-to-top"
+    >
+      <button class="btn size-10" @click="scrollToTop">
+        <span class="icon-[tabler--arrow-up]" />
+      </button>
+    </div>
   </div>
 </template>
 
@@ -103,5 +93,38 @@ const scrollToTop = () => {
     visibility: visible;
     translate: 0;
   }
+}
+
+.menu-origin {
+  transform-origin: top right;
+}
+
+.menu-overlay-enter-active,
+.menu-overlay-leave-active {
+  transition: opacity 200ms ease;
+}
+
+.menu-overlay-enter-from,
+.menu-overlay-leave-to {
+  opacity: 0;
+}
+
+.menu-container-enter-active,
+.menu-container-leave-active {
+  transition:
+    transform 250ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 200ms ease;
+}
+
+.menu-container-enter-from,
+.menu-container-leave-to {
+  transform: scale(0);
+  opacity: 0;
+}
+
+.menu-container-enter-to,
+.menu-container-leave-from {
+  transform: scale(1);
+  opacity: 1;
 }
 </style>
