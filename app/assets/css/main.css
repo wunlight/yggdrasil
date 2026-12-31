@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @import "badge.css";
+@import "blog.css";
 @import "button.css";
 
 @plugin "@iconify/tailwind4";

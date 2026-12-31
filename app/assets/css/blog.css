@@ -1,0 +1,13 @@
+@layer components {
+  .blog-section-title {
+    @apply uppercase font-medium text-slate-500;
+  }
+
+  .blog-title {
+    @apply font-semibold text-3xl;
+  }
+
+  .code-wrap {
+    @apply px-1 py-0.5 font-mono text-sm text-slate-700 bg-slate-200 rounded-sm;
+  }
+}
