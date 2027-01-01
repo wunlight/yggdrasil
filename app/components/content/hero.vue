@@ -1,5 +1,3 @@
-<script setup lang="ts"></script>
-
 <template>
   <div
     class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-mauve-100 border-b-4 border-black"

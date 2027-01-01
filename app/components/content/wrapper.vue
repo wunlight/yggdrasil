@@ -7,12 +7,14 @@
 <style>
 h2 {
   margin-top: 1.5rem;
+  margin-bottom: -1rem;
   text-transform: uppercase;
   font-weight: 500;
   color: var(--color-slate-500);
 }
 
 h3 {
+  margin-top: 0.25rem;
   font-weight: 600;
   font-size: 1.375rem;
 }

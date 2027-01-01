@@ -3,7 +3,7 @@ projectId: amigo
 title: Building a Full-Stack POS with Go
 ---
 
-::content-hero
+::hero
 #title
 POS System
 Amigo Motor
@@ -24,7 +24,7 @@ Amigo Motor
 
 ::
 
-::content-wrapper
+::wrapper
 
 ## Project Background
 
@@ -46,7 +46,7 @@ The main challenge in designing the cashier interface was to accommodate the way
 
 To reflect this workflow, I designed the cashier page as a single workspace where the item catalog and current transaction are accessible at the same time. The catalog is placed on the left, while the transaction cart remains visible in a side panel on the right. This layout allows the cashier to browse available services and spareparts while keeping track of the current transaction without switching between separate screens.
 
-::::content-image{src="/images/projects/amigo/cashier.png" caption="Amigo POS cashier interface."}
+::::image-figure{src="/images/projects/amigo/cashier.png" caption="Amigo POS cashier interface."}
 ::::
 
 ### Supporting Flexible Transaction Pricing
