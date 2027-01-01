@@ -2,11 +2,6 @@
 const showMenu = ref(false);
 const showContact = ref(false);
 
-const navTo = (path: string) => {
-  navigateTo(path);
-  showMenu.value = false;
-};
-
 const openContact = () => {
   showContact.value = true;
   showMenu.value = false;

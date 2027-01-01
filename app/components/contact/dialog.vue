@@ -1,29 +1,26 @@
 <script setup lang="ts">
-const show = defineModel<boolean>({ default: false });
+const showDialog = defineModel<boolean>({ default: false });
 
-const open = () => (show.value = true);
-const close = () => (show.value = false);
+const close = () => (showDialog.value = false);
 </script>
 
 <template>
-  <slot name="trigger" :open="open" />
-
-  <div v-if="show" class="fixed inset-0 grid place-content-center bg-black/40 backdrop-blur z-99">
-    <div class="flex flex-col gap-4 p-4 bg-white border-2 rounded-lg">
-      <div class="flex items-center justify-between gap-4">
+  <UiDialog v-model="showDialog">
+    <div
+      class="flex flex-col gap-3 self-center my-auto p-3 bg-white border-2 border-black rounded-lg shadow-[4px_4px_0_0_var(--color-black)]"
+    >
+      <div class="flex items-center justify-between gap-3">
         <p class="font-medium text-lg">My Contacts</p>
-        <button class="btn p-0 size-9 shadow-none" @click="close">
+        <button class="btn p-0 size-9 border-0 hover:border-2 shadow-none" @click="close">
           <span class="icon-[tabler--x]"></span>
         </button>
       </div>
-
-      <hr class="border-zinc-300" />
-
-      <div class="flex flex-col gap-2">
+      <hr />
+      <div class="flex flex-col gap-1.5">
         <a
           href="mailto:rafael14wun@gmail.com"
           target="_blank"
-          class="flex items-center gap-2 p-1.5 hover:bg-purple-400 hover:outline-2 rounded"
+          class="flex items-center gap-2 p-1.5 hover:text-white hover:bg-purple-500 hover:outline-2 outline-black rounded"
         >
           <span class="icon-[tabler--mail] text-2xl" />
           <span>rafael14wun@gmail.com</span>
@@ -31,7 +28,7 @@ const close = () => (show.value = false);
         <a
           href="https://github.com/wunlight"
           target="_blank"
-          class="flex items-center gap-2 p-1.5 hover:bg-purple-400 hover:outline-2 rounded"
+          class="flex items-center gap-2 p-1.5 hover:text-white hover:bg-purple-500 hover:outline-2 outline-black rounded"
         >
           <span class="icon-[tabler--brand-github] text-2xl" />
           <span>wunlight</span>
@@ -39,12 +36,12 @@ const close = () => (show.value = false);
         <a
           href="https://www.linkedin.com/in/rafael-wun-4411243a3"
           target="_blank"
-          class="flex items-center gap-2 p-1.5 hover:bg-purple-400 hover:outline-2 rounded"
+          class="flex items-center gap-2 p-1.5 hover:text-white hover:bg-purple-500 hover:outline-2 outline-black rounded"
         >
           <span class="icon-[tabler--brand-linkedin] text-2xl" />
           <span>Rafael Wun</span>
         </a>
       </div>
     </div>
-  </div>
+  </UiDialog>
 </template>
