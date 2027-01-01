@@ -23,31 +23,31 @@
     box-shadow: 4px 4px 0 0 var(--color-black);
 
     &.lime {
-      --btn-accent-color: var(--color-lime-300);
+      --btn-accent-color: var(--color-lime-400);
       --btn-color: var(--color-black);
       --btn-background: var(--btn-accent-color);
-      --btn-hover-background: var(--color-lime-400);
+      --btn-hover-background: var(--color-lime-300);
     }
 
     &.rose {
-      --btn-accent-color: var(--color-rose-300);
+      --btn-accent-color: var(--color-rose-400);
       --btn-color: var(--color-black);
       --btn-background: var(--btn-accent-color);
-      --btn-hover-background: var(--color-rose-400);
+      --btn-hover-background: var(--color-rose-300);
     }
 
     &.purple {
-      --btn-accent-color: var(--color-purple-300);
+      --btn-accent-color: var(--color-purple-400);
       --btn-color: var(--color-black);
       --btn-background: var(--btn-accent-color);
-      --btn-hover-background: var(--color-purple-400);
+      --btn-hover-background: var(--color-purple-300);
     }
 
     &.amber {
-      --btn-accent-color: var(--color-amber-300);
+      --btn-accent-color: var(--color-amber-400);
       --btn-color: var(--color-black);
       --btn-background: var(--btn-accent-color);
-      --btn-hover-background: var(--color-amber-400);
+      --btn-hover-background: var(--color-amber-300);
     }
 
     &.small {
