@@ -1,6 +1,5 @@
 ---
 projectId: amigo
-title: Building a Full-Stack POS with Go
 ---
 
 ::hero
