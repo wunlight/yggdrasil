@@ -5,7 +5,7 @@ import { SKILLS } from "~/constants/skills";
 
 <template>
   <div
-    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-mauve-200 border-x-4 border-black"
+    class="content-wrapper flex flex-col gap-24 px-4 md:px-8 lg:px-12 py-12 bg-mauve-100 border-x-4 border-black"
   >
     <div class="flex flex-col">
       <h6 class="flex flex-col uppercase font-medium text-5xl md:text-6xl xl:text-7xl">
@@ -88,7 +88,7 @@ import { SKILLS } from "~/constants/skills";
   </div>
 
   <div
-    class="content-wrapper grid grid-cols-1 xl:grid-cols-5 gap-12 px-4 md:px-8 lg:px-12 py-12 bg-mauve-200 border-x-4 border-black"
+    class="content-wrapper grid grid-cols-1 xl:grid-cols-5 gap-12 px-4 md:px-8 lg:px-12 py-12 bg-mauve-100 border-x-4 border-black"
   >
     <div class="xl:col-span-2 flex flex-col gap-3">
       <h6 class="uppercase font-medium text-lg md:text-xl xl:text-2xl">04 | Skills</h6>

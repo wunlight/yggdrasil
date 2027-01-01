@@ -33,9 +33,23 @@ const scrollToTop = () => {
         <span class="icon-[tabler--menu-2] text-lg"></span>
       </button>
 
-      <div class="btn hidden xl:flex py-3 hover:bg-white">
-        <button class="btn border-none shadow-none" @click="navTo('/')">Home</button>
-        <button class="btn border-none shadow-none" @click="navTo('/projects')">Projects</button>
+      <div class="btn hidden xl:flex py-3 hover:bg-white active:scale-100">
+        <NuxtLink to="/" v-slot="{ isExactActive }">
+          <button
+            class="btn shadow-none"
+            :class="isExactActive ? 'text-rose-400 border-rose-300' : 'border-none'"
+          >
+            Home
+          </button>
+        </NuxtLink>
+        <NuxtLink to="/projects" v-slot="{ isExactActive }">
+          <button
+            class="btn shadow-none"
+            :class="isExactActive ? 'text-rose-400 border-rose-300' : 'border-none'"
+          >
+            Projects
+          </button>
+        </NuxtLink>
         <button class="btn border-none shadow-none" @click="openContact">Contact</button>
         <a
           href="/resume.pdf"
@@ -54,8 +68,24 @@ const scrollToTop = () => {
         <Transition name="menu-container" appear>
           <div class="fixed right-3 top-4 btn menu-origin">
             <div class="flex flex-col gap-1.5 w-52">
-              <button class="btn shadow-none" @click="navTo('/')">Home</button>
-              <button class="btn shadow-none" @click="navTo('/projects')">Projects</button>
+              <NuxtLink to="/" v-slot="{ isExactActive }">
+                <button
+                  class="btn shadow-none w-full"
+                  :class="{ rose: isExactActive }"
+                  @click="showMenu = false"
+                >
+                  Home
+                </button>
+              </NuxtLink>
+              <NuxtLink to="/projects" v-slot="{ isExactActive }">
+                <button
+                  class="btn shadow-none w-full"
+                  :class="{ rose: isExactActive }"
+                  @click="showMenu = false"
+                >
+                  Projects
+                </button>
+              </NuxtLink>
               <button class="btn shadow-none" @click="openContact">Contact</button>
               <a
                 href="/resume.pdf"

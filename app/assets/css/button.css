@@ -29,6 +29,13 @@
       --btn-hover-background: var(--color-lime-400);
     }
 
+    &.rose {
+      --btn-accent-color: var(--color-rose-300);
+      --btn-color: var(--color-black);
+      --btn-background: var(--btn-accent-color);
+      --btn-hover-background: var(--color-rose-400);
+    }
+
     &.purple {
       --btn-accent-color: var(--color-purple-300);
       --btn-color: var(--color-black);

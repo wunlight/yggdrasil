@@ -7,7 +7,7 @@ import heimdall from "~/assets/images/projects/heimdall.png";
 export const PROJECTS: Project[] = [
   {
     id: "amigo",
-    title: "Amigo Motor - POS System",
+    title: "Building a Full-Stack POS with Go",
     blogTitle: ["POS System", "Amigo Motor"],
     thumbnail: amigo,
     techStacks: [
@@ -21,16 +21,16 @@ export const PROJECTS: Project[] = [
       blog: true,
     },
     featured: true,
-    component: defineAsyncComponent(() => import("~/components/project/amigo.vue")),
   },
   {
     id: "apilogik",
-    title: "Apilogik Watch - Realtime Fire Alarm Monitoring",
-    blogTitle: ["Realtime Monitoring", "Apilogik Watch"],
+    title: "Improving Frontend Performance in a Real-Time Monitoring System",
+    blogTitle: ["Realtime Monitoring System", "Apilogik Watch"],
     thumbnail: apilogik,
     techStacks: [
       { name: "TypeScript", severity: "" },
       { name: "Vue", severity: "lime" },
+      { name: "Pinia", severity: "amber" },
       { name: "Leaflet", severity: "purple" },
     ],
     links: {
@@ -38,7 +38,6 @@ export const PROJECTS: Project[] = [
       blog: true,
     },
     featured: true,
-    component: defineAsyncComponent(() => import("~/components/project/apilogik.vue")),
   },
   {
     id: "heimdall",
