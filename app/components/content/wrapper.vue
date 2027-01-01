@@ -4,7 +4,7 @@
   </div>
 </template>
 
-<style>
+<style scoped>
 h2 {
   margin-top: 1.5rem;
   margin-bottom: -1rem;
