@@ -2,7 +2,7 @@
 projectId: amigo
 ---
 
-::hero
+::hero{class="bg-emerald-100"}
 #title
 POS System
 Amigo Motor

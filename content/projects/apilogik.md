@@ -2,7 +2,7 @@
 projectId: apilogik
 ---
 
-::hero
+::hero{class="bg-red-100"}
 #title
 Realtime Monitoring System
 Apilogik Watch

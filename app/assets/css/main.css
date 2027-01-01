@@ -4,6 +4,8 @@
 @import "blog.css";
 @import "button.css";
 
+@source "../../../content";
+
 @plugin "@iconify/tailwind4";
 
 @font-face {

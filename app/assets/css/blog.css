@@ -1,13 +1,21 @@
-@layer components {
-  .blog-section-title {
-    @apply uppercase font-medium text-slate-500;
-  }
+.blog-content h2 {
+  margin-top: 1.5rem;
+  margin-bottom: -1rem;
+  text-transform: uppercase;
+  font-weight: 500;
+  color: var(--color-slate-500);
+}
 
-  .blog-title {
-    @apply font-semibold text-3xl;
-  }
+.blog-content h3 {
+  margin-top: 0.25rem;
+  font-weight: 600;
+  font-size: 1.375rem;
+}
 
-  .code-wrap {
-    @apply px-1 py-0.5 font-mono text-sm text-slate-700 bg-slate-200 rounded-sm;
-  }
+.blog-content ul {
+  list-style: disc;
+}
+
+.blog-content li {
+  margin-left: 1.5rem;
 }

@@ -12,14 +12,9 @@ const close = () => (show.value = false);
     <div class="flex flex-col gap-4 p-4 bg-white border-2 rounded-lg">
       <div class="flex items-center justify-between gap-4">
         <p class="font-medium text-lg">My Contacts</p>
-        <UiButton
-          icon="icon-[tabler--x]"
-          severity="plain"
-          size="sm"
-          :raised="false"
-          squared
-          @click="close"
-        />
+        <button class="btn p-0 size-9 shadow-none" @click="close">
+          <span class="icon-[tabler--x]"></span>
+        </button>
       </div>
 
       <hr class="border-zinc-300" />
