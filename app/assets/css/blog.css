@@ -12,6 +12,11 @@
   font-size: 1.375rem;
 }
 
+.blog-content h4 {
+  font-weight: 600;
+  font-size: 1.15rem;
+}
+
 .blog-content ul {
   list-style: disc;
 }

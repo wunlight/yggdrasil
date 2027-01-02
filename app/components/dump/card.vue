@@ -38,8 +38,12 @@ const shadowColor = computed(() => {
       /> -->
       <span class="icon-[tabler--photo-off] size-10"></span>
     </div>
-    <div class="flex flex-col gap-3 p-3">
+    <div class="flex flex-col gap-1.5 p-3">
       <h2 class="line-clamp-2 font-medium text-base md:text-lg xl:text-xl">{{ data.title }}</h2>
+      <button class="btn lime self-start" @click="navigateTo(`/dumps/${data.id}`)">
+        <span>Read This</span>
+        <span class="icon-[tabler--arrow-up-right]"></span>
+      </button>
     </div>
   </div>
 </template>

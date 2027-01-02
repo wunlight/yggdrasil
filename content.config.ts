@@ -10,5 +10,12 @@ export default defineContentConfig({
         projectId: z.string(),
       }),
     }),
+    dumps: defineCollection({
+      type: "page",
+      source: "dumps/*.md",
+      schema: z.object({
+        dumpId: z.string(),
+      }),
+    }),
   },
 });
