@@ -26,4 +26,5 @@ logs
 !.vscode/settings.json
 !.vscode/extensions.json
 
-# dotenv environment variable files
+.dumps/
+.dumps/*
