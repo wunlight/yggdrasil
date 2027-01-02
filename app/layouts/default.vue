@@ -45,6 +45,14 @@ const scrollToTop = () => {
             Projects
           </button>
         </NuxtLink>
+        <NuxtLink to="/braindump" v-slot="{ isExactActive }">
+          <button
+            class="btn shadow-none"
+            :class="isExactActive ? 'text-rose-400 border-rose-300' : 'border-none'"
+          >
+            Brain Dump
+          </button>
+        </NuxtLink>
         <button class="btn border-none shadow-none" @click="openContact">Contact</button>
         <a
           href="/resume.pdf"
@@ -79,6 +87,15 @@ const scrollToTop = () => {
                   @click="showMenu = false"
                 >
                   Projects
+                </button>
+              </NuxtLink>
+              <NuxtLink to="/braindump" v-slot="{ isExactActive }">
+                <button
+                  class="btn shadow-none w-full"
+                  :class="{ rose: isExactActive }"
+                  @click="showMenu = false"
+                >
+                  Brain Dump
                 </button>
               </NuxtLink>
               <button class="btn shadow-none" @click="openContact">Contact</button>

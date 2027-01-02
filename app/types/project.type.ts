@@ -1,5 +1,3 @@
-import type { Component } from "vue";
-
 interface TechStack {
   name: string;
   severity: string;
@@ -17,5 +15,4 @@ export interface Project {
     blog?: boolean;
   };
   featured?: boolean;
-  component?: Component;
 }

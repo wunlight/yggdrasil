@@ -1,12 +1,35 @@
 <script setup lang="ts">
-defineProps<{
+const props = defineProps<{
   data: Project;
 }>();
+
+const SHADOW_COLORS = [
+  "var(--color-rose-400)",
+  "var(--color-amber-400)",
+  "var(--color-cyan-400)",
+  "var(--color-purple-400)",
+  "var(--color-lime-400)",
+  "var(--color-emerald-400)",
+] as const;
+
+function hashToIndex(value: string | number, modulo: number): number {
+  const str = String(value);
+  let hash = 0;
+  for (let i = 0; i < str.length; i++) {
+    hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+  }
+  return hash % modulo;
+}
+
+const shadowColor = computed(() => {
+  const idx = hashToIndex(props.data.id, SHADOW_COLORS.length);
+  return SHADOW_COLORS[idx];
+});
 </script>
 
 <template>
   <div class="relative flex flex-col">
-    <div class="thumbnail">
+    <div class="thumbnail" :style="{ '--highlight-shadow-color': shadowColor }">
       <img
         v-if="data.thumbnail"
         :src="data.thumbnail"
@@ -55,21 +78,3 @@ defineProps<{
     </div>
   </div>
 </template>
-
-<style scoped>
-.thumbnail {
-  --highlight-shadow-color: var(--color-cyan-400);
-
-  display: grid;
-  place-content: center;
-  aspect-ratio: 16/9;
-  color: var(--color-zinc-300);
-  background-color: var(--color-zinc-700);
-  border: 4px solid var(--color-black);
-  border-radius: var(--radius-lg);
-  box-shadow:
-    4px 4px 0 0 var(--highlight-shadow-color),
-    8px 8px 0 0 var(--color-black);
-  overflow: hidden;
-}
-</style>
